@@ -17,7 +17,7 @@ The use of git here will be very important. It's a way to track changes over tim
 I actually think longer term I may need to migrate out of Github to maximise this long term. Some kind of visual note taking/publishing app, with an incorruptible git timeline would be good for building this out. But for now we can use Github.
 
 In terms of my goals for the first week of 2027 it's pretty simple -
-- Build out this. Think of a good name for it. And write about my past, present, and future plans. And to include that random past/future bucket list in there too. As I said these plans won't just be work related.
+- Build out this. Think of a good name for it. And write about my past, present, and future plans. And to include that random past/future bucket list in there too. As I said these plans won't just be work related. This includes going through notes and journalling I've done in the past 8 months and drawing conclusions from it and making things neat. 
 - Get into a good routine with exercise and training.
 - Sort out my cloud accounts.
 - Change my name fully. Name matters - a new chapter demands a new name.
