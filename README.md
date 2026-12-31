@@ -20,6 +20,6 @@ In terms of my goals for the first week of 2027 it's pretty simple -
 - Build out this. Think of a good name for it. And write about my past, present, and future plans. And to include that random past/future bucket list in there too. As I said these plans won't just be work related. This includes going through notes and journalling I've done in the past 8 months and drawing conclusions from it and making things neat. 
 - Get into a good routine with exercise and training.
 - Sort out my cloud accounts.
-- Change my name fully. Name matters - a new chapter demands a new name.
+- Change my name fully. Name matters - a new chapter demands a new name. I may take a fortnight on this but it'll be an early goal of 2027 for sure.
 - Find some flexible, retail/labour work to get some cash in my pocket.
 
